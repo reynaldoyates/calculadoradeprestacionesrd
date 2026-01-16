@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Calculadora de Prestaciones RD</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<h2>Calculadora de Prestaciones Laborales – RD</h2>
+
+<label>Fecha de Entrada:</label>
+<input type="date" id="fechaEntrada">
+
+<label>Fecha de Salida:</label>
+<input type="date" id="fechaSalida">
+
+<h3>Salarios y Comisiones (12 meses)</h3>
+<table>
+<thead>
+<tr><th>#</th><th>Salario</th><th>Comisión</th><th>Total</th></tr>
+</thead>
+<tbody id="tablaSalarios"></tbody>
+</table>
+
+<p>Total Anual: RD$ <span id="suma">0.00</span></p>
+<p>Promedio Mensual: RD$ <span id="promedio">0.00</span></p>
+
+<h3>Opciones</h3>
+<label><input type="checkbox" id="cesantia" checked> Incluir cesantía</label><br>
+<label><input type="checkbox" id="preaviso"> Fue preavisado</label><br>
+<label><input type="checkbox" id="vacaciones" checked> Vacaciones no disfrutadas</label><br>
+<label><input type="checkbox" id="navidad" checked> Incluir salario de Navidad</label>
+
+<br><br>
+<button onclick="calcularPrestacionesFinal()">Calcular</button>
+
+<h3>Tiempo Laborado</h3>
+<p id="tiempo"></p>
+
+<h3>Detalle del Cálculo</h3>
+<div id="detalle"></div>
+
+<h3>Total a Pagar</h3>
+<p class="total">RD$ <span id="resultado">0.00</span></p>
+
+<script src="script.js"></script>
+</body>
+</html>
